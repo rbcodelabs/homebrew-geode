@@ -1,8 +1,8 @@
 cask "geode" do
   arch arm: "arm64"
 
-  version "0.30.21"
-  sha256 "2baaf8382d4731ac4f072b0d04d6cba2f4fdce787a4c171c4887144adddc1557"
+  version "0.31.0"
+  sha256 "23a3ee8be80db7d318f2624d37fbe0878060ce409dac4a48428f3020181de094"
 
   url "https://github.com/rbcodelabs/geode/releases/download/v#{version}/Geode-#{version}-#{arch}.dmg"
   name "Geode"
